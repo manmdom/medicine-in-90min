@@ -4,7 +4,7 @@
    Same-origin assets: cache-first. Google fonts: stale-while-revalidate.
    Updates: the new worker waits until the page sends SKIP_WAITING («في نسخة جديدة — حدّث»),
    so the cached copy and the user's progress are never pulled out from under them. */
-const VERSION = '2026123109170';
+const VERSION = '2026123109225';
 const CACHE = 'm90-' + VERSION;
 const FONTS = 'm90-fonts';
 
@@ -17,7 +17,7 @@ const PRECACHE = [
   "./icons/icon-512.png",
   "./icons/maskable-512.png",
   "./icons/apple-touch-icon.png",
-  "./assets/index-4xKw0rOG.js",
+  "./assets/index-CJ3ukeli.js",
   "./assets/index-J9TePKSU.css",
   "./media/q129.webp",
   "./media/q37.webp",
