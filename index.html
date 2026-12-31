@@ -7,20 +7,24 @@
     <meta name="description" content="Medicine in 90min — بنك أسئلة الباطنة لطلبة الطب في ليبيا. مجاني، بلا اشتراك." />
     <title>Medicine in 90min — بنك أسئلة الباطنة</title>
     <link rel="icon" href="icons/icon-192.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Medicine 90" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <script>
-      // Offline reading only: cache the app so it opens without internet.
-      // No manifest and no install prompt: this is a website, not an app.
+      // Offline: the service worker caches the whole app (shell, JS/CSS, fonts)
+      // so it opens and works with no internet after the first online visit.
       if ('serviceWorker' in navigator) {
-        window.addEventListener('load', function () {
-          navigator.serviceWorker.register('sw.js').catch(function () {});
-        });
+        navigator.serviceWorker.register('sw.js', { scope: './', updateViaCache: 'none' }).catch(function () {});
       }
     </script>
-    <script type="module" crossorigin src="/medicine-in-90min/assets/index-D64-fq7d.js"></script>
-    <link rel="stylesheet" crossorigin href="/medicine-in-90min/assets/index-Dd1b8PeL.css">
+    <script type="module" crossorigin src="/medicine-in-90min/assets/index-Dt7c95iH.js"></script>
+    <link rel="stylesheet" crossorigin href="/medicine-in-90min/assets/index-D-ZDkIkI.css">
   </head>
   <body>
     <div id="root"></div>
